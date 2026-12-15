@@ -24,7 +24,6 @@ Undergraduate Research Assistant, Aerospace Systems Design Laboratory (ASDL)
 - Wrote ROS 2 software to log radio signal strength on 950 MHz (Heltec) and 2.4 GHz (MikroTik) links; built network characterization models; analyzed signal strength against position in MATLAB from lake tests.
 
 **Pirelli North America**, Smart Manufacturing Intern (May 2025 to Aug 2025)
-- Designed universal tooling for PNCS application in tire assembly, replacing 10 to 15 size-specific tools with no cycle-time penalty.
 
 **Synergy Robotics Lab, Kennesaw State**, Undergraduate Research Team Lead (Aug 2023 to Jan 2025)
 - Led a 3-person team. Built 3D PCA and RANSAC shape estimation from 10k-point stereo point clouds, under 7% error; RealSense D455 and YOLOv11 perception; tested on a Husky UGV with a 7-DOF Kinova arm.
