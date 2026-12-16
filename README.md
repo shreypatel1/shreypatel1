@@ -22,7 +22,7 @@ ArduPilot, MAVLink / MAVROS, Gazebo, RViz2, BehaviorTree.CPP, py_trees, PCL, YOL
 - Characterizing the radio network of a BlueBoat-based multi-vehicle platform to improve communication reliability.
 
 **GT Marine Robotics Group**, RobotX Project Lead and Vehicle Autonomy Responsible Engineer (Aug 2025 to present)
-- Led vehicle autonomy for the team's RobotX 2026 entry in Singapore: multi-vehicle tracking, behavior-tree mission autonomy, path following and a three-layer safety system.
+- Led vehicle autonomy for the team's RobotX 2026 entry in Singapore: multi-vehicle tracking, behavior-tree mission autonomy and path following.
 - Set the technical roadmap for the team's fleet of surface, underwater and aerial vehicles.
 - As Mechanical Lead, designed quick-release prop shrouds and an ejectable tether between the underwater and surface vehicles.
 - Competed with the team at RoboBoat 2026 and RoboSub 2026.
